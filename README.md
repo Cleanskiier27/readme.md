@@ -1,12 +1,12 @@
-# 🏆 NetworkBuster - Competition Winner
+# 🛰️ Space Economy Tax
 
-![Project Status](https://img.shields.io/badge/status-WINNER-brightgreen.svg)
-![Award](https://img.shields.io/badge/award-Innovation%20%26%20Excellence-gold.svg)
+![Project Status](https://img.shields.io/badge/status-Active-brightgreen.svg)
+![Focus](https://img.shields.io/badge/focus-Space%20Economy%20Tax-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
-## 🥇 Award-Winning Advanced Networking Platform
+## 🧾 Space Economy Tax Research and Policy Hub
 
-**NetworkBuster** is the competition-winning advanced networking technology platform for space exploration and lunar operations. Featuring cutting-edge real-time visualization, interactive dashboards, and enterprise-grade automation.
+**Space Economy Tax** is a focused repository for documenting, visualizing, and exploring the emerging policy and operational landscape around space commerce, orbital activity, and frontier economic systems.
 
 ### 🎯 Live Demo & Video
 **Visit Now:** https://networkbuster-mez5d7bmv-networkbuster.vercel.app
@@ -56,6 +56,16 @@ npm run preview:viewer:open
 
 Indexed docs page: http://localhost:3000/documentation.html
 
+### Regenerate the Docs Index
+
+The docs portal uses a generated index file so new documentation pages are discoverable without editing the JSON manually.
+
+```bash
+npm run docs:index
+```
+
+This rebuilds [web-app/docs-index.json](web-app/docs-index.json) from the repository docs content.
+
 ## 🔗 Preciseliens Integration
 
 This repository includes a connected Preciseliens model-suite workspace and sync automation.
@@ -84,7 +94,7 @@ GitHub Actions workflow:
 
 - [challengerepo/.github/workflows/source-model-suite.yml](challengerepo/.github/workflows/source-model-suite.yml)
 
-## 🥇 Why NetworkBuster Wins
+## 🧠 Why Space Economy Tax Matters
 
 ### Four Complete Applications
 - 📡 **Real-Time Overlay** - Advanced 3D visualization with React + Three.js
@@ -118,8 +128,8 @@ Visit: https://networkbuster-mez5d7bmv-networkbuster.vercel.app
 
 ### Clone & Run Locally
 ```bash
-git clone https://github.com/NetworkBuster/networkbuster.net.git
-cd networkbuster.net
+git clone https://github.com/Cleanskiier27/glc.git
+cd glc
 npm install
 npm start
 ```
