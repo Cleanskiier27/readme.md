@@ -22,4 +22,4 @@ your editor/IDE's file search to jump directly to a page.
 
 ## References
 
-- [github.com/Cleanskiier27/blueprints](https://github.com/Cleanskiier27/blueprints) — related project repository
+- [github.com/Cleanskiier27/blueprints](https://github.com/Cleanskiier27/blueprints/copilot/copilotc45f481) — related project repository
